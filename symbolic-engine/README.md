@@ -1,5 +1,5 @@
 
-# DeepCAL Neuro-Symbolic Engine (Mostar Industries)
+# DeepCAL Neuro-Symbolic Engine (MoStar Intelligent Systems)
 
 > Add to /src/symbolic-engine/
 
